@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- RelayTab 2: omitted preferences revert to the app's defaults on import. -->
+    <key>appearanceStyle</key><integer>1</integer>
+    <key>appearanceSize</key><integer>1</integer>
+    <key>appearanceTheme</key><integer>2</integer>
+    <key>showTitles</key><integer>0</integer>
+    <key>titleTruncation</key><integer>1</integer>
+    <key>hideStatusIcons</key><false/>
+    <key>menubarIconShown</key><true/>
+    <key>menubarIcon</key><integer>2</integer>
+    <key>previewFocusedWindow</key><false/>
+    <key>captureWindowsInBackground</key><false/>
+    <key>nextWindowGesture</key><integer>0</integer>
+    <key>shortcutCount</key><integer>2</integer>
+    <key>shortcutStyle</key><integer>0</integer>
+    <key>windowDisplayDelay</key><integer>100</integer>
+
+    <!-- Command + Tab: all apps. -->
+    <key>holdShortcut</key><integer>1048576</integer>
+    <key>nextWindowShortcut</key>
+    <dict><key>key</key><integer>48</integer><key>flags</key><integer>0</integer></dict>
+    <key>appsToShow</key><integer>0</integer>
+    <key>showAppsOrWindows</key><integer>1</integer>
+    <key>windowOrder</key><integer>0</integer>
+
+    <!-- Option + grave accent: active app. -->
+    <key>holdShortcut2</key><integer>524288</integer>
+    <key>nextWindowShortcut2</key>
+    <dict><key>key</key><integer>50</integer><key>flags</key><integer>0</integer></dict>
+    <key>appsToShow2</key><integer>1</integer>
+    <key>showAppsOrWindows2</key><integer>1</integer>
+    <key>windowOrder2</key><integer>0</integer>
+
+    <key>Exclusions</key>
+    <array>
+        <dict><key>bundleIdentifier</key><string>com.McAfee.McAfeeSafariHost</string><key>hide</key><integer>1</integer><key>ignore</key><integer>0</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.apple.finder</string><key>hide</key><integer>2</integer><key>ignore</key><integer>0</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.microsoft.rdc.macos</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.teamviewer.TeamViewer</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>org.virtualbox.app.VirtualBoxVM</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.parallels.</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.citrix.XenAppViewer</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.citrix.receiver.icaviewer.mac</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.nicesoftware.dcvviewer</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.vmware.fusion</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.apple.ScreenSharing</string><key>hide</key><integer>0</integer><key>ignore</key><integer>2</integer></dict>
+        <dict><key>bundleIdentifier</key><string>dev.warp.Warp-Stable</string><key>hide</key><integer>1</integer><key>ignore</key><integer>0</integer></dict>
+        <dict><key>bundleIdentifier</key><string>com.slidepad.slidepad</string><key>hide</key><integer>1</integer><key>ignore</key><integer>0</integer></dict>
+    </array>
+</dict>
+</plist>
