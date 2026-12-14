@@ -1,0 +1,23 @@
+RelayTab 2.0.0
+Copyright © 2026 RelayTab contributors
+
+RelayTab is free software under the GNU General Public License, version 3.
+It comes without warranty, including any implied warranty of merchantability
+or fitness for a particular purpose. See COPYING for the full license.
+
+RelayTab is an independent project. It incorporates parts of AltTab for macOS
+by Louis Pontoise and the AltTab contributors, distributed under GPLv3.
+https://github.com/lwouis/alt-tab-macos/tree/v11.11.0
+Revision: 9daadcac5eab7fd606a128a15cc8fd47be834678
+
+The search engine in vendor/SearchTestable.swift and the translations in
+resources/*.lproj/Localizable.strings come from the above release. The gesture
+handler, settings model, filtering, ordering, switcher and shortcut behavior
+were adapted for the RelayTab Rust and AppKit implementation on 2026-12-14.
+The bundled source archive includes the complete corresponding source and
+build scripts. No AltTab activation service, license key or account is used.
+
+To rebuild on macOS, install Apple's Command Line Tools and Rust with Cargo,
+extract RelayTab-source.zip, and run make package inside its RelayTab directory.
+The resulting local application is dist/RelayTab.app. Permission decisions
+and signing identities are local to the Mac and are not included in the source.
